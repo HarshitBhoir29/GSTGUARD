@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GST Guard — Smart GST Verification & CA Compliance Platform</title>
+
+    <!-- Google Fonts: Outfit (Headings), Plus Jakarta Sans (Body), JetBrains Mono (Financials) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css?v=6">
+</head>
+<body>
+
+    <!-- LANDING / TEMPLATE WEBSITE VIEW -->
+    <div id="landing-view" class="view active">
+
+        <!-- Sticky Navigation -->
+        <header class="site-header">
+            <div class="site-container header-inner">
+                <a href="#top" class="brand-mark">
+                    <span class="brand-icon"><i class="ph-fill ph-shield-check"></i></span>
+                    <span class="brand-text">GST Guard</span>
+                </a>
+
+                <nav class="site-nav" aria-label="Primary Navigation">
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#stories">Stories</a>
+                    <a href="#reads">Reads</a>
+                </nav>
+
+                <div class="header-actions">
+                    <button type="button" class="btn-link open-login-trigger">Sign In</button>
+                    <button type="button" class="btn btn-dark open-login-trigger">
+                        Get Started <i class="ph ph-caret-right"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section (Warm Stone) -->
+        <section id="top" class="band-stone hero-section">
+            <div class="site-container hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow-pill">GST COMPLIANCE SIMPLIFIED</span>
+                    <h1>Smart solutions.<br>GST verification services.</h1>
+                    <p class="hero-lead">
+                        Unlock effortless GST compliance for your CA practice with automated GSTR-2B matching, mismatch detection, and instant Draft 3B preparation.
+                    </p>
+                    <div class="hero-cta-row">
+                        <button type="button" class="btn btn-dark btn-lg open-login-trigger">
+                            Get Started <i class="ph ph-caret-right"></i>
+                        </button>
+                        <a href="#services" class="btn btn-stone-outline btn-lg">Explore Workflow</a>
+                    </div>
+                    <div class="hero-trust-row">
+                        <div class="trust-item">
+                            <span class="trust-dot"><i class="ph-fill ph-check-circle"></i></span>
+                            <span>Auto 2B Match</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-dot"><i class="ph-fill ph-clock-countdown"></i></span>
+                            <span>Instant Draft 3B</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-dot"><i class="ph-fill ph-paper-plane-tilt"></i></span>
+                            <span>Client Reminders</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="hero-photo-frame">
+                        <img src="assets/hero-accountant.jpg" alt="Chartered accountant reviewing GST reconciliation documents at a sunlit desk">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Value Proposition Section (White) -->
+        <section id="about" class="band-white section-pad">
+            <div class="site-container">
+                <div class="section-heading centered">
+                    <span class="eyebrow-pill">WHY GST GUARD</span>
+                    <h2>Simplify your GST filings and grow your practice</h2>
+                    <p>Choose us for accuracy, reliability, automated reconciliations, proactive mismatch alerts, and faster monthly closures.</p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-item">
+                        <div class="feature-icon-box">
+                            <i class="ph ph-file-magnifying-glass"></i>
+                        </div>
+                        <h3>Proven accuracy in strategic GST reconciliation</h3>
+                        <p>Cross-verify Purchase Registers against GSTR-2B in seconds to protect every rupee of eligible Input Tax Credit.</p>
+                    </article>
+
+                    <article class="feature-item">
+                        <div class="feature-icon-box">
+                            <i class="ph ph-chart-line-up"></i>
+                        </div>
+                        <h3>Innovative technology for streamlined operations</h3>
+                        <p>Replace manual Excel VLOOKUPs with automated arithmetic checks, supplier GSTIN validation, and unified client switching.</p>
+                    </article>
+
+                    <article class="feature-item">
+                        <div class="feature-icon-box">
+                            <i class="ph ph-shield-check"></i>
+                        </div>
+                        <h3>Dependable precision in reporting and Draft 3B</h3>
+                        <p>Count on consistent GSTR-3B auto-drafts and exportable audit reports that keep clients ready ahead of portal deadlines.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modern Approach Photo Cards Section (Warm Stone) -->
+        <section id="services" class="band-stone section-pad">
+            <div class="site-container">
+                <div class="section-heading centered">
+                    <span class="eyebrow-pill">OUR PLATFORM</span>
+                    <h2>Innovation redefined: a modern approach to GST</h2>
+                    <p>Experience our tech-driven compliance engine, unified client management, and audit-ready reporting built for Indian CA firms.</p>
+                </div>
+
+                <div class="approach-grid">
+                    <article class="approach-card">
+                        <img src="assets/approach-reconcile.jpg" alt="Dual-file GST ledger reconciliation on laptop">
+                        <div class="approach-overlay">
+                            <h3>We reconcile ledgers in seconds</h3>
+                            <p>Dual-file GSTR-2B &amp; Purchase Register matching</p>
+                        </div>
+                    </article>
+
+                    <article class="approach-card">
+                        <img src="assets/approach-analytics.jpg" alt="Reviewing ITC mismatch analytics on tablet">
+                        <div class="approach-overlay">
+                            <h3>We flag ITC risks early</h3>
+                            <p>Arithmetic, missing GSTIN &amp; portal discrepancy detection</p>
+                        </div>
+                    </article>
+
+                    <article class="approach-card">
+                        <img src="assets/approach-advisory.jpg" alt="Chartered accountants collaborating on Draft GSTR-3B">
+                        <div class="approach-overlay">
+                            <h3>We turn drafts into filings</h3>
+                            <p>Auto-populated Draft 3B PDFs &amp; client reminders</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Stories Section (White) -->
+        <section id="stories" class="band-white section-pad">
+            <div class="site-container">
+                <div class="section-heading centered">
+                    <span class="eyebrow-pill">SUCCESS STORIES</span>
+                    <h2>Success stories</h2>
+                    <p>Explore how Chartered Accountants cut manual reconciliation time and catch ITC mismatches earlier.</p>
+                </div>
+
+                <div class="stories-grid">
+                    <article class="story-card">
+                        <p class="story-quote">"We switched our monthly 2B matching to GST Guard across 40+ clients. The arithmetic and missing-GSTIN checks saved our articles team every filing cycle."</p>
+                        <div class="story-author">
+                            <strong>H. Bhoir &amp; Associates</strong>
+                            <span>Chartered Accountants, Mumbai</span>
+                        </div>
+                        <div class="story-metric">
+                            <span class="metric-value">- 40%</span>
+                            <span class="metric-label">Decrease in monthly filing hours</span>
+                        </div>
+                    </article>
+
+                    <article class="story-card">
+                        <p class="story-quote">"Having Purchase Register mismatches, net cash payable, and Draft 3B numbers in one clean workspace prevents last-minute portal surprises."</p>
+                        <div class="story-author">
+                            <strong>Mehta &amp; Kulkarni LLP</strong>
+                            <span>GST Advisory Practice, Pune</span>
+                        </div>
+                        <div class="story-metric">
+                            <span class="metric-value">99.4%</span>
+                            <span class="metric-label">Pre-filing mismatch catch rate</span>
+                        </div>
+                    </article>
+
+                    <article class="story-card">
+                        <p class="story-quote">"Client document follow-ups used to stall our entire 10th-of-the-month schedule. Now overdue sales and purchase registers are tracked in one view."</p>
+                        <div class="story-author">
+                            <strong>Deshmukh Tax Consultants</strong>
+                            <span>Audit &amp; Compliance, Nashik</span>
+                        </div>
+                        <div class="story-metric">
+                            <span class="metric-value">3x</span>
+                            <span class="metric-label">Faster client document turnaround</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Financial Reads Section (Warm Stone) -->
+        <section id="reads" class="band-stone section-pad">
+            <div class="site-container reads-layout">
+                <div class="reads-intro">
+                    <span class="eyebrow-pill">LATEST INSIGHTS</span>
+                    <h2>Financial reads</h2>
+                    <p>Practical compliance guides, ITC audit checklists, and filing insights for modern GST practitioners.</p>
+                    <button type="button" class="btn btn-dark open-login-trigger">Open CA Workspace <i class="ph ph-caret-right"></i></button>
+                </div>
+
+                <div class="reads-list">
+                    <article class="read-card">
+                        <img src="assets/approach-reconcile.jpg" alt="GST reconciliation guide thumbnail">
+                        <div class="read-content">
+                            <h4>Navigating GSTR-2B: expert reconciliation workflows for CA practices</h4>
+                            <span class="read-meta">12 Dec 2026 &bull; Compliance Guide</span>
+                        </div>
+                    </article>
+
+                    <article class="read-card">
+                        <img src="assets/approach-analytics.jpg" alt="ITC cash flow management thumbnail">
+                        <div class="read-content">
+                            <h4>ITC and cash-flow protection: essential checks before filing GSTR-3B</h4>
+                            <span class="read-meta">04 Dec 2026 &bull; ITC Advisory</span>
+                        </div>
+                    </article>
+
+                    <article class="read-card">
+                        <img src="assets/approach-advisory.jpg" alt="Client reminder automation thumbnail">
+                        <div class="read-content">
+                            <h4>Eliminating late client registers with structured monthly reminders</h4>
+                            <span class="read-meta">28 Nov 2026 &bull; Practice Ops</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="site-container footer-inner">
+                <div class="footer-brand">
+                    <div class="brand-mark light">
+                        <span class="brand-icon"><i class="ph-fill ph-shield-check"></i></span>
+                        <span class="brand-text">GST Guard</span>
+                    </div>
+                    <p>Enterprise GST reconciliation, mismatch verification, and Draft 3B automation built for Chartered Accountants.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h5>Platform</h5>
+                    <a href="#about">Why GST Guard</a>
+                    <a href="#services">Workflow</a>
+                    <a href="#stories">Success Stories</a>
+                    <a href="#reads">Financial Reads</a>
+                </div>
+
+                <div class="footer-links">
+                    <h5>CA Workspace</h5>
+                    <a href="#" class="open-login-trigger">Sign In</a>
+                    <a href="#" class="open-login-trigger">GSTR-2B Match</a>
+                    <a href="#" class="open-login-trigger">Draft 3B Preview</a>
+                    <a href="#" class="open-login-trigger">Client Reminders</a>
+                </div>
+            </div>
+            <div class="site-container footer-bottom">
+                <span>&copy; 2026 GST Guard. All rights reserved.</span>
+                <span>Built for H. Bhoir &amp; Associates</span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- LOGIN VIEW -->
+    <div id="login-view" class="view">
+        <div class="login-split">
+            <!-- Left Branding Side -->
+            <div class="login-branding">
+                <div class="branding-content">
+                    <button type="button" class="back-home-btn" id="back-to-landing-btn">
+                        <i class="ph ph-arrow-left"></i> Back to Website
+                    </button>
+                    <div class="logo">
+                        <span class="brand-icon"><i class="ph-fill ph-shield-check"></i></span>
+                        <h1>GST Guard</h1>
+                    </div>
+                    <h2>The Modern Standard for GST Compliance.</h2>
+                    <p>Detect ITC mismatches, manage client filings, and generate accurate Draft 3B reports in one unified workspace.</p>
+                    <div class="login-highlights">
+                        <span><i class="ph-fill ph-check-circle"></i> GSTR-2B &amp; Purchase Register Match</span>
+                        <span><i class="ph-fill ph-check-circle"></i> Instant Draft 3B PDF Export</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Form Side -->
+            <div class="login-form-container">
+                <div class="login-form-wrapper">
+                    <span class="eyebrow-pill">CA WORKSPACE</span>
+                    <h3 class="login-title">Sign In to Workspace</h3>
+                    <p class="login-subtitle">Enter your firm credentials to access client filings and reconciliation tools.</p>
+
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="ph ph-envelope-simple"></i>
+                                <input type="email" id="email" placeholder="ca@firm.com" value="harshit@gmail.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <div class="input-wrapper">
+                                <i class="ph ph-lock-key"></i>
+                                <input type="password" id="password" placeholder="••••••••" value="123456">
+                            </div>
+                        </div>
+                        <div class="form-options">
+                            <label class="checkbox-label">
+                                <input type="checkbox"> Remember me
+                            </label>
+                            <a href="#" class="forgot-link">Forgot Password?</a>
+                        </div>
+                        <button type="button" id="sign-in-btn" class="btn btn-dark btn-block btn-lg">
+                            Sign In <i class="ph ph-caret-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- APP SHELL -->
+    <div id="app-view" class="view">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="brand-icon"><i class="ph-fill ph-shield-check"></i></span>
+                    <span>GST Guard</span>
+                </div>
+            </div>
+
+            <!-- Client Switcher -->
+            <div class="client-switcher" id="client-switcher-btn">
+                <div class="cs-info">
+                    <span class="cs-name" id="selected-client-name">Loading...</span>
+                    <span class="cs-gstin mono" id="selected-client-gstin">Loading...</span>
+                </div>
+                <i class="ph ph-caret-up-down"></i>
+                <div class="cs-dropdown" id="cs-dropdown" style="display: none;">
+                    <ul id="cs-dropdown-list">
+                        <!-- Populated via JS -->
+                    </ul>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <p class="nav-label">MAIN MENU</p>
+                <ul class="nav-list">
+                    <li>
+                        <a href="#" class="nav-link active" data-target="dashboard">
+                            <i class="ph ph-squares-four"></i> Dashboard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link" data-target="upload">
+                            <i class="ph ph-upload-simple"></i> Upload Data
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link" data-target="errors">
+                            <i class="ph ph-warning-circle"></i> Error Report
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link" data-target="summary">
+                            <i class="ph ph-file-text"></i> GST Summary
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link" data-target="reminders">
+                            <i class="ph ph-paper-plane-tilt"></i> Client Reminders
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link" data-target="draft-3b">
+                            <i class="ph ph-file-pdf"></i> Draft 3B Preview
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Harshit+Bhoir&background=ee6c4d&color=ffffff" alt="User" class="avatar">
+                    <div class="user-info">
+                        <span class="user-name">Harshit Bhoir</span>
+                        <span class="firm-name">H. Bhoir &amp; Associates</span>
+                    </div>
+                </div>
+                <div class="sidebar-footer-actions">
+                    <button id="view-site-btn" class="log-out-btn" title="View Public Website"><i class="ph ph-globe"></i></button>
+                    <button id="logout-btn" class="log-out-btn" title="Sign Out"><i class="ph ph-sign-out"></i></button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <h2 class="page-title" id="current-page-title">Dashboard</h2>
+                </div>
+                <div class="topbar-right">
+                    <div class="fy-selector">
+                        <span class="fy-label">Financial Year</span>
+                        <select class="fy-select">
+                            <option>FY 2025-26</option>
+                            <option selected>FY 2026-27</option>
+                        </select>
+                    </div>
+                    <button class="icon-btn notification-btn" type="button" aria-label="Notifications">
+                        <i class="ph ph-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Pages Container -->
+            <div class="pages-container">
+
+                <!-- Dashboard Page -->
+                <div id="dashboard" class="page active">
+
+                    <div class="stat-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon clients-icon"><i class="ph ph-users"></i></div>
+                            <div class="stat-info">
+                                <p class="stat-title">Total Clients</p>
+                                <h3 class="stat-value mono" id="stat-clients">...</h3>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon returns-icon"><i class="ph ph-file-check"></i></div>
+                            <div class="stat-info">
+                                <p class="stat-title">Returns Filed (YTD)</p>
+                                <h3 class="stat-value mono" id="stat-returns">...</h3>
+                            </div>
+                        </div>
+                        <div class="stat-card error-card">
+                            <div class="stat-icon errors-icon"><i class="ph ph-warning"></i></div>
+                            <div class="stat-info">
+                                <p class="stat-title">Pending Mismatches</p>
+                                <h3 class="stat-value mono" id="stat-mismatches">...</h3>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon payable-icon"><i class="ph ph-currency-inr"></i></div>
+                            <div class="stat-info">
+                                <p class="stat-title">Avg. GST Payable</p>
+                                <h3 class="stat-value mono" id="stat-avg-payable">...</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid">
+                        <div class="chart-card comparison-card">
+                            <div class="chart-header">
+                                <h3>GSTR-1 vs GSTR-3B Comparison</h3>
+                                <button class="btn-icon" type="button"><i class="ph ph-dots-three"></i></button>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="comparisonChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card distribution-card">
+                            <div class="chart-header">
+                                <h3>Mismatch Distribution</h3>
+                            </div>
+                            <div class="chart-body">
+                                <canvas id="errorChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Upload Page -->
+                <div id="upload" class="page">
+                    <div class="upload-container">
+                        <div class="upload-controls">
+                            <div class="upload-control-group">
+                                <label for="upload-doc-type">Document Type</label>
+                                <select id="upload-doc-type" class="filter-select">
+                                    <option value="auto" selected>Auto-Detect (Recommended)</option>
+                                    <option value="gstr2b">Portal GSTR-2B (Inward ITC)</option>
+                                    <option value="purchase">Purchase Register (Books)</option>
+                                    <option value="gstr1">GSTR-1 / Sales Register (Outward)</option>
+                                    <option value="gstr3b">GSTR-3B Summary JSON</option>
+                                </select>
+                            </div>
+                            <span class="upload-hint">Select 1 file to validate &amp; populate Draft 3B, or 2 files together (GSTR-2B + Purchase Register) to reconcile invoices.</span>
+                        </div>
+                        <div class="upload-zone" id="drop-zone">
+                            <div class="upload-icon"><i class="ph ph-cloud-arrow-up"></i></div>
+                            <h3>Drag &amp; Drop Real GST Documents Here</h3>
+                            <p>Supports official GSTR-2B / GSTR-1 / GSTR-3B JSON, Excel (.xlsx/.xls), and CSV ledgers.</p>
+                            <div class="upload-divider"><span>OR</span></div>
+                            <label class="btn btn-outline" for="file-input">Browse Files</label>
+                            <input type="file" id="file-input" multiple hidden accept=".json, .xlsx, .xls, .csv">
+                        </div>
+                    </div>
+
+                    <!-- Live Processing Result Panel -->
+                    <div id="upload-result-card" class="table-card" style="display: none;">
+                        <div class="card-header">
+                            <div>
+                                <h3 id="result-title">Document Processed</h3>
+                                <span class="report-meta" id="result-subtitle"></span>
+                            </div>
+                            <span id="result-status-badge" class="status status-success"></span>
+                        </div>
+                        <div class="result-body">
+                            <div class="result-metrics-grid" id="result-metrics-grid"></div>
+                            <div id="result-findings-preview"></div>
+                            <div class="result-actions">
+                                <button type="button" class="btn btn-outline" data-jump-page="errors">View Error Report</button>
+                                <button type="button" class="btn btn-outline" data-jump-page="summary">Open GST Summary</button>
+                                <button type="button" class="btn btn-dark" data-jump-page="draft-3b">Preview Draft 3B <i class="ph ph-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="table-card">
+                        <div class="card-header">
+                            <h3>Recent Uploads</h3>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>File Name</th>
+                                        <th>Return Type</th>
+                                        <th>Date Uploaded</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="recent-uploads-body">
+                                    <tr>
+                                        <td colspan="5" style="text-align: center; color: var(--c-ink-muted);">Loading recent uploads...</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Error Report Page -->
+                <div id="errors" class="page">
+                    <div class="filters-bar">
+                        <div class="search-box">
+                            <i class="ph ph-magnifying-glass"></i>
+                            <input type="text" placeholder="Search by GSTIN or Party Name...">
+                        </div>
+                        <div class="filter-actions">
+                            <select class="filter-select">
+                                <option>All Mismatches</option>
+                                <option>ITC Mismatches</option>
+                                <option>Liability Mismatches</option>
+                            </select>
+                            <button class="btn btn-outline" type="button"><i class="ph ph-download-simple"></i> Export</button>
+                        </div>
+                    </div>
+
+                    <div class="table-card">
+                        <div class="card-header">
+                            <h3>Mismatch Detection Report</h3>
+                            <span class="report-meta">Data matched between GSTR-2B and Purchase Register</span>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="data-table mismatch-table">
+                                <thead>
+                                    <tr>
+                                        <th>Invoice No.</th>
+                                        <th>Party Name</th>
+                                        <th class="text-right">Portal ITC (2B)</th>
+                                        <th class="text-right">Books ITC</th>
+                                        <th class="text-right">Difference</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="mismatch-table-body">
+                                    <tr>
+                                        <td colspan="7" style="text-align: center; color: var(--c-ink-muted);">No mismatch data available.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GST Summary Page -->
+                <div id="summary" class="page">
+                    <div class="summary-cards">
+                        <!-- Outward Liability -->
+                        <div class="summary-card gold-border">
+                            <div class="s-card-header">
+                                <h3>Total Outward Liability</h3>
+                                <div class="badge-gold">GSTR-1</div>
+                            </div>
+                            <div class="s-card-body">
+                                <div class="tax-row">
+                                    <span>IGST</span>
+                                    <span class="mono" id="out-igst">₹0.00</span>
+                                </div>
+                                <div class="tax-row">
+                                    <span>CGST</span>
+                                    <span class="mono" id="out-cgst">₹0.00</span>
+                                </div>
+                                <div class="tax-row">
+                                    <span>SGST</span>
+                                    <span class="mono" id="out-sgst">₹0.00</span>
+                                </div>
+                                <hr>
+                                <div class="tax-row total">
+                                    <span>Total Tax</span>
+                                    <span class="mono" id="out-total">₹0.00</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Eligible ITC -->
+                        <div class="summary-card blue-border">
+                            <div class="s-card-header">
+                                <h3>Eligible ITC</h3>
+                                <div class="badge-blue">GSTR-2B</div>
+                            </div>
+                            <div class="s-card-body">
+                                <div class="tax-row">
+                                    <span>IGST</span>
+                                    <span class="mono" id="itc-igst">₹0.00</span>
+                                </div>
+                                <div class="tax-row">
+                                    <span>CGST</span>
+                                    <span class="mono" id="itc-cgst">₹0.00</span>
+                                </div>
+                                <div class="tax-row">
+                                    <span>SGST</span>
+                                    <span class="mono" id="itc-sgst">₹0.00</span>
+                                </div>
+                                <hr>
+                                <div class="tax-row total">
+                                    <span>Total ITC</span>
+                                    <span class="mono" id="itc-total">₹0.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Final Payable -->
+                    <div class="payable-banner">
+                        <div class="payable-info">
+                            <h3><i class="ph-fill ph-wallet"></i> Net Cash Payable</h3>
+                            <p>For the tax period of March 2026</p>
+                        </div>
+                        <div class="payable-amount mono" id="net-payable">
+                            ₹0.00
+                        </div>
+                    </div>
+
+                    <div class="action-bar-right">
+                        <button class="btn btn-outline" type="button">Preview Challan</button>
+                        <button class="btn btn-primary" type="button">File GSTR-3B <i class="ph ph-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Client Reminders Page -->
+                <div id="reminders" class="page">
+                    <div class="filters-bar">
+                        <div class="search-box">
+                            <i class="ph ph-magnifying-glass"></i>
+                            <input type="text" placeholder="Search clients...">
+                        </div>
+                        <button class="btn btn-primary" type="button"><i class="ph ph-paper-plane-right"></i> Send All Pending</button>
+                    </div>
+
+                    <div class="table-card">
+                        <div class="card-header">
+                            <h3>Pending Document Reminders</h3>
+                            <span class="report-meta">Automated workflow for pending files</span>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Client Name</th>
+                                        <th>Missing Document</th>
+                                        <th>Due Date</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="reminders-table-body">
+                                    <tr class="row-error">
+                                        <td>TechCorp Solutions</td>
+                                        <td class="diff-error">Purchase Register (GSTR-2)</td>
+                                        <td>08 Apr 2026</td>
+                                        <td>Overdue</td>
+                                        <td><button class="btn-small btn-primary" type="button"><i class="ph ph-whatsapp-logo"></i> WhatsApp</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Draft 3B Page -->
+                <div id="draft-3b" class="page">
+                    <div class="summary-cards">
+                        <div class="summary-card gold-border" style="grid-column: span 2;">
+                            <div class="s-card-header">
+                                <h3>GSTR-3B Auto-Draft (March 2026)</h3>
+                                <button class="btn btn-primary" type="button"><i class="ph ph-download-simple"></i> Download PDF</button>
+                            </div>
+                            <div class="s-card-body" style="padding: 24px;">
+                                <p class="text-muted" style="margin-bottom: 24px;">This is a visual representation mapping your uploaded GSTR-1 and 2B match data directly into the exact layout of the government portal's form. This prevents manual calculation errors or transpositions.</p>
+
+                                <h4 style="margin-bottom: 12px; color: var(--c-navy-900);">3.1 Details of Outward Supplies and inward supplies liable to reverse charge</h4>
+                                <table class="data-table" style="margin-bottom: 32px;">
+                                    <thead>
+                                        <tr>
+                                            <th>Nature of Supplies</th>
+                                            <th class="text-right">Total Taxable Value (₹)</th>
+                                            <th class="text-right">Integrated Tax (₹)</th>
+                                            <th class="text-right">Central Tax (₹)</th>
+                                            <th class="text-right">State/UT Tax (₹)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>(a) Outward taxable supplies</td>
+                                            <td class="text-right mono" id="d3b-out-taxable">...</td>
+                                            <td class="text-right mono" id="d3b-out-igst">...</td>
+                                            <td class="text-right mono" id="d3b-out-cgst">...</td>
+                                            <td class="text-right mono" id="d3b-out-sgst">...</td>
+                                        </tr>
+                                        <tr>
+                                            <td>(b) Outward taxable supplies (zero rated)</td>
+                                            <td class="text-right mono">0.00</td>
+                                            <td class="text-right mono">0.00</td>
+                                            <td class="text-right mono">0.00</td>
+                                            <td class="text-right mono">0.00</td>
+                                        </tr>
+                                        <tr class="tax-row total">
+                                            <td>Total Liability</td>
+                                            <td class="text-right mono" id="d3b-out-taxable-total">...</td>
+                                            <td class="text-right mono" id="d3b-out-igst-total">...</td>
+                                            <td class="text-right mono" id="d3b-out-cgst-total">...</td>
+                                            <td class="text-right mono" id="d3b-out-sgst-total">...</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+
+                                <h4 style="margin-bottom: 12px; color: var(--c-navy-900);">4. Eligible ITC</h4>
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Details</th>
+                                            <th class="text-right">Integrated Tax (₹)</th>
+                                            <th class="text-right">Central Tax (₹)</th>
+                                            <th class="text-right">State/UT Tax (₹)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>(A) ITC Available (Auto-Populated from 2B)</td>
+                                            <td class="text-right mono" id="d3b-itc-igst">...</td>
+                                            <td class="text-right mono" id="d3b-itc-cgst">...</td>
+                                            <td class="text-right mono" id="d3b-itc-sgst">...</td>
+                                        </tr>
+                                        <tr>
+                                            <td>(B) ITC Reversed</td>
+                                            <td class="text-right mono">0.00</td>
+                                            <td class="text-right mono">0.00</td>
+                                            <td class="text-right mono">0.00</td>
+                                        </tr>
+                                        <tr class="tax-row total">
+                                            <td>(C) Net ITC Available (A-B)</td>
+                                            <td class="text-right mono" id="d3b-itc-igst-net" style="color: var(--c-success);">...</td>
+                                            <td class="text-right mono" id="d3b-itc-cgst-net" style="color: var(--c-success);">...</td>
+                                            <td class="text-right mono" id="d3b-itc-sgst-net" style="color: var(--c-success);">...</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Script -->
+    <script src="app.js?v=6"></script>
+</body>
+</html>

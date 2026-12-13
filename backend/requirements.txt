@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart    # For file uploads
+python-dotenv       # Environment variables
+motor               # MongoDB Async Driver
+python-jose[cryptography] # JWT parsing
+pydantic
+email-validator
+pandas
+openpyxl
+passlib
+bcrypt==4.0.1
+python-multipart
+reportlab
